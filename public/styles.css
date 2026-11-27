@@ -340,3 +340,9 @@ footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top
   .dl-item { flex-direction: column; align-items: stretch; }
   .dl-item .btn { justify-content: center; }
 }
+
+/* 11/28 手機:右下角「Powered by Netlify」標籤會蓋到彈窗的「前往加入 Discord」→ 手機版彈窗往上留空間 */
+@media (max-width: 520px) {
+  .modal-overlay { padding-bottom: 84px; }
+  .modal-card { max-height: calc(100vh - 110px); }
+}
