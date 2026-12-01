@@ -14,12 +14,12 @@
 </head>
 <body>
 <nav class="nav"><div class="w">
-  <a class="brand" href="#top"><img src="logo.png" alt="" width="42" height="42"><b>TMD專業跑殺團</b></a>
-  <div class="menu"><a href="#news">最新消息</a><a href="#downloads">產品下載</a><a href="#start">怎麼開始</a><a href="#guide">使用說明</a></div>
+  <a class="brand" href="#top"><img src="logo-main.png" alt="" width="42" height="42"><b>TMD專業跑殺團</b></a>
+  <div class="menu"><a href="#news">最新消息</a><a href="#features">功能介紹</a><a href="#downloads">下載</a><a href="#start">新手報到</a><a href="#install">安裝教學</a><a href="#buy">試用購買</a><a href="#faq">常見問題</a></div>
   <a class="btn cut pri" href="#" onclick="openModal(); return false;"><i class="fa-brands fa-discord"></i> 加入 Discord</a>
 </div></nav>
 <header class="stage" id="top">
-  <img class="mark" src="logo.png" alt="TMD 專業跑殺團" width="330" height="330">
+  <img class="mark" src="logo-main.png" alt="TMD 專業跑殺團" width="330" height="330">
   <div class="w slides">
     <div class="slide on"><small>TMD 全自動系統</small><h1><i>全自動</i>，<br>從登入到<u>開打</u></h1><p>自動登入、自動進房、自動開打，全程不用手。</p></div>
     <div class="slide"><small>TMD 跑殺</small><h1><u>自動跑殺</u>，<br>一場接一場</h1><p>自動開房、自動修復、斷線自動重啟。</p></div>
@@ -28,63 +28,96 @@
   <div class="dots"><button aria-label="第 1 張" class="on"></button><button aria-label="第 2 張"></button></div>
 </header>
 <div class="quick"><div class="w">
-  <a href="#downloads"><em>01</em><span><strong>下載程式</strong><small>最新版完整包</small></span></a>
-  <a href="#guide"><em>02</em><span><strong>新手必看</strong><small>安裝步驟、常見問題</small></span></a>
-  <a href="#" onclick="openModal(); return false;"><em>03</em><span><strong>試用購買</strong><small>Discord 自助</small></span></a>
-  <a href="#" onclick="openModal(); return false;"><em>04</em><span><strong>客服中心</strong><small>Discord 按鈕問問題</small></span></a>
+  <a href="#downloads"><em>01</em><span><strong>下載程式</strong><small>掛機、跑殺最新版</small></span></a>
+  <a href="#install"><em>02</em><span><strong>安裝教學</strong><small>6 步，約 10 分鐘</small></span></a>
+  <a href="#buy"><em>03</em><span><strong>試用購買</strong><small>先試用 10 天</small></span></a>
+  <a href="#faq"><em>04</em><span><strong>常見問題</strong><small>先找答案，再問客服</small></span></a>
 </div></div>
 <main class="w">
   <section id="news" class="sec"><h2 class="hd">最新消息</h2><div class="news" id="newsList"></div></section>
-  <section id="downloads" class="sec"><h2 class="hd">選擇你的產品</h2><div class="prod">
+  <section id="features" class="sec"><h2 class="hd">功能介紹</h2><div class="feat">
+    <div><i class="fa-solid fa-right-to-bracket"></i><strong>自動登入</strong><p>自動開遊戲、登入、選伺服器和分流，一路到大廳。</p><span>掛機・跑殺</span></div>
+    <div><i class="fa-solid fa-door-open"></i><strong>自動進房</strong><p>自動找指定室長的房間，滿房換下一間，被退回會再找。</p><span>掛機</span></div>
+    <div><i class="fa-solid fa-gamepad"></i><strong>自動掛機</strong><p>進房後自動準備，一場接一場，4 種掛機模式可選。</p><span>掛機</span></div>
+    <div><i class="fa-solid fa-house"></i><strong>自動開房</strong><p>套用你設定的房名、模式和場次，房間關掉自動再開。</p><span>跑殺</span></div>
+    <div><i class="fa-solid fa-bolt"></i><strong>自動跑殺</strong><p>玩家都準備好就開始，進戰場後自動跑殺，一場接一場。</p><span>跑殺</span></div>
+    <div><i class="fa-solid fa-shield-halved"></i><strong>自動保護</strong><p>遊戲卡住、沒反應、斷線自動重開，再自動回到房間。</p><span>掛機・跑殺</span></div>
+    <div><i class="fa-solid fa-mobile-screen"></i><strong>手機通知</strong><p>需要你處理、已自動處理好，直接傳到手機的 Discord。</p><span>掛機・跑殺</span></div>
+    <div><i class="fa-solid fa-chart-column"></i><strong>每天 8 點報告</strong><p>跑了多久、打了幾場、自動處理幾次，每天早上一份。</p><span>掛機・跑殺</span></div>
+  </div></section>  <section id="downloads" class="sec"><h2 class="hd">選擇你的產品</h2><div class="prod">
     <article class="product c blue" data-product="afk"><div class="ic"><i class="fa-solid fa-robot"></i></div><div class="product-head"><div class="product-name">全自動掛機</div><span class="badge badge-loading" data-role="badge">讀取中</span></div><p class="product-desc">無人值守、自動登入、自動進房、全自動掛機。</p><div data-role="body"></div></article>
     <article class="product c red" data-product="run"><div class="ic"><i class="fa-solid fa-bolt"></i></div><div class="product-head"><div class="product-name">跑殺</div><span class="badge badge-loading" data-role="badge">讀取中</span></div><p class="product-desc">全自動跑殺程式，自動修復、斷線自動重啟、自動開房。</p><div data-role="body"></div></article>
   </div></section>
-  <section id="start" class="sec"><h2 class="hd">怎麼開始</h2><div class="steps">
-    <div><b>1</b><strong>加入 Discord</strong><p>先看加入說明，再進來。</p></div><div><b>2</b><strong>完成報到</strong><p>到「新人報到」按按鈕，24 小時內完成。</p></div><div><b>3</b><strong>領試用</strong><p>照機器人的按鈕一步一步做。</p></div><div><b>4</b><strong>開始使用</strong><p>下載、輸入授權碼，完成。</p></div>
-  </div></section>
-  <div class="sec">
-  <!-- 授權須知 -->
-  <section class="notice">
-    <h3><i class="fa-solid fa-lightbulb"></i> 軟體使用與授權須知</h3>
-    <ul>
-      <li><strong>自由下載：</strong>本站提供之完整包及說明文件皆可自由免費下載安裝。</li>
-      <li><strong>專屬授權機制：</strong>本軟體採用專屬授權碼認證，輸入有效授權碼即可開通全功能運作。</li>
-      <li><strong>授權取得方式：</strong>軟體採付費開通機制。試用、購買、續約都在 Discord：加入後先到「新人報到」報到，再到申請頻道按按鈕。</li>
-    </ul>
+  <section id="start" class="sec"><h2 class="hd">新手報到</h2>
+    <div class="steps">
+      <div><b>1</b><strong>加入 Discord</strong><p>按「加入 Discord」，看完加入說明再進來。</p></div>
+      <div><b>2</b><strong>完成報到</strong><p>到「📝新人報到」按〔開始報到〕，<em>24 小時內</em>完成。</p></div>
+      <div><b>3</b><strong>選你要的</strong><p>照機器人的按鈕一步一步做，頻道就會打開。</p></div>
+      <div><b>4</b><strong>領 10 天試用</strong><p>按〔🎁 領取 10 天試用〕，貼上機器碼。</p></div>
+    </div>
+    <div class="two">
+      <div class="box b"><h3>🔵 加入 TMD 跑殺團</h3><p>報到選 🔵，同意社群規範後，機器人會給你 LINE 社群連結。管理員確認後，就能領 TMD 的試用、掛 TMD 的房間。</p></div>
+      <div class="box g"><h3>🟢 自己開房／掛機</h3><p>報到選 🟢，自己開房，或在平常掛機的房間使用。這區的授權不能掛 TMD 的房間，之後想加入，到 🆘客服中心 按〔我有問題〕。</p></div>
+    </div>
+    <p class="cen"><a class="btn cut pri" href="#" onclick="openModal(); return false;"><i class="fa-brands fa-discord"></i> 加入 Discord 開始報到</a></p>
   </section>
-
-
-  <!-- 使用說明 -->
-  <section id="guide" class="guide">
-    <h2><i class="fa-solid fa-book"></i> 使用說明</h2>
-    <div class="guide-grid">
-      <div class="guide-block">
-        <h3>安裝步驟</h3>
-        <ol>
-          <li>下載「完整包」，解壓縮到任意資料夾。</li>
-          <li>執行資料夾內的主程式。Windows 可能跳出 SmartScreen 警告，點「其他資訊」→「仍要執行」。</li>
-          <li>輸入授權碼開通全功能。授權碼在 Discord 申請頻道取得（試用、購買都一樣）。</li>
-          <li>程式啟動時會自動檢查新版本，有新版會提示更新。</li>
-        </ol>
-      </div>
-      <div class="guide-block">
-        <h3>常見問題</h3>
-        <dl>
-          <dt>下載後被瀏覽器或防毒軟體攔截？</dt>
-          <dd>程式未經數位簽章，屬正常現象。請選擇「保留」並將程式資料夾加入防毒排除清單。</dd>
-          <dt>授權碼無效？</dt>
-          <dd>請確認沒有多餘空白，或聯繫管理員確認授權狀態。</dd>
-          <dt>更新後設定不見了？</dt>
-          <dd>設定檔為預設值，個人設定另存於程式資料夾，更新不會影響。若仍有問題請回報管理員。</dd>
-        </dl>
-      </div>
+  <section id="install" class="sec"><h2 class="hd">安裝教學</h2>
+    <div class="steps six">
+      <div><b>1</b><strong>下載程式</strong><p>開房的電腦下載「跑殺」，掛機的電腦或虛擬機下載「全自動掛機」。</p></div>
+      <div><b>2</b><strong>解壓縮</strong><p>虛擬機裡不能解壓縮時，在本機解好，整個資料夾拖進去。</p></div>
+      <div><b>3</b><strong>用系統管理員執行</strong><p>程式和遊戲都要，按右鍵「以系統管理員身分執行」。</p></div>
+      <div><b>4</b><strong>複製機器碼</strong><p>打開程式，在「機器碼」那一格按複製。</p></div>
+      <div><b>5</b><strong>拿 Key、啟用</strong><p>在 Discord 申請到 Key，整則複製，貼上後按「啟用授權」。</p></div>
+      <div><b>6</b><strong>設定、開始</strong><p>設定好按 <em>F1</em> 開始、<em>F2</em> 停止。螢幕縮放要 <em>100%</em>。</p></div>
+    </div>
+    <h3 class="sub">裝不起來看這裡</h3>
+    <div class="fix">
+      <div><strong>下載被瀏覽器或防毒擋下</strong><span>程式未經數位簽章，屬正常現象。選「保留」，並把程式資料夾加入防毒排除清單</span></div>
+      <div><strong>Windows 跳出 SmartScreen</strong><span>點「其他資訊」→「仍要執行」</span></div>
+      <div><strong>Win7 缺少 api-ms-win-crt</strong><span>安裝 Windows 更新 KB4457144</span></div>
+      <div><strong>Win7 按啟用授權連不上</strong><span>到 🆘客服中心 拿 Win7 連線修復工具</span></div>
+      <div><strong>遊戲啟動程式打不開</strong><span>安裝 .NET Framework 4.7 以上</span></div>
+      <div><strong>下載或安裝莫名失敗</strong><span>先換手機熱點再試一次</span></div>
+      <div><strong>Key 啟用失敗</strong><span>Key 沒複製完整，整則重新複製</span></div>
+      <div><strong>程式點了沒反應</strong><span>程式和遊戲都「以系統管理員身分執行」</span></div>
     </div>
   </section>
-
-  
+  <section id="buy" class="sec"><h2 class="hd">試用・購買・續約</h2>
+    <div class="three">
+      <div class="box g"><h3>🎁 先試用</h3><ul><li>免費試用 10 天，功能全開</li><li>報到後在 Discord 按按鈕，貼機器碼就能領</li><li>Discord 帳號未滿 30 天不能自己領，到 🆘客服中心 按〔我有問題〕</li></ul></div>
+      <div class="box b"><h3>🔑 再購買</h3><ul><li>按〔🔑 購買/續約〕，機器人幫你配方案、算金額</li><li>付款後在討論串按〔✅ 我付好了〕</li><li>Key 會發到你的專屬討論串</li><li><em>購買後不退費，請先試用再決定</em></li></ul></div>
+      <div class="box y"><h3>🔄 續約不吃虧</h3><ul><li>快到期機器人會提醒你</li><li>剩下的天數（試用也算）自動加上去</li><li>重灌、換電腦，剩餘天數免費補發（每 30 天 1 次）</li></ul></div>
+    </div>
+    <div class="box y note"><strong>授權規則：</strong>授權 Key 不得分享、轉賣、外流，違規會停用。完整規則請看 <a href="terms.html">授權須知與使用同意書</a>。</div>
+  </section>
+  <section id="faq" class="sec"><h2 class="hd">常見問題</h2><div class="faq">
+    <div><h3>🔑 授權</h3>
+      <details><summary>啟用失敗、Key 無效</summary><p>Key 要用「這台」電腦的機器碼領，本機和虛擬機不能互換。請整串複製，前後不要多空白。</p></details>
+      <details><summary>顯示已超過有效期限</summary><p>收到 Key 超過 3 天才啟用，到 🆘客服中心 按〔我有問題〕重新申請。</p></details>
+      <details><summary>掛機和跑殺要分開輸入嗎？</summary><p>不用，同一台電腦輸入一次就好。</p></details>
+      <details><summary>授權顯示暫停</summary><p>需要網路，連上網就恢復。</p></details>
+      <details><summary>更新後設定不見了？</summary><p>個人設定另外存放，更新不會影響。還是有問題，到 🆘客服中心 按〔我有問題〕。</p></details></div>
+    <div><h3>🎮 使用</h3>
+      <details><summary>卡住、點錯位置</summary><p>先按 F2 停止，再按 F1 開始；不行就把程式和遊戲都關掉重開。遊戲開在主螢幕，執行中不要移動視窗或改解析度。</p></details>
+      <details><summary>週二早上登不進遊戲</summary><p>每週二 09:00～12:00 遊戲維護，是正常的。</p></details>
+      <details><summary>一直顯示「尋找房間中」</summary><p>確認室長開房了、你們同伺服器同分流，再重新截室長圖片，把整個名字框進去。程式要最新版。</p></details>
+      <details><summary>只有掛機功能，怎麼進房？</summary><p>先按「開始執行」，在大廳按 F8，再自己點房間。</p></details>
+      <details><summary>跑殺開打後人物不動（Win7）</summary><p>佈景主題改「Windows 7 基本」。</p></details></div>
+    <div><h3>💬 Discord</h3>
+      <details><summary>看不到方案、申請頻道</summary><p>先到「📝新人報到」按〔開始報到〕，報到完頻道就會出現。</p></details>
+      <details><summary>超過 24 小時被移出</summary><p>從官網重新按「加入 Discord」，再報到一次就好。</p></details>
+      <details><summary>按鈕顯示「交互失敗」</summary><p>機器人可能暫時離線，過幾分鐘再按。</p></details>
+      <details><summary>找不到我的專屬討論串</summary><p>到當初按按鈕的頻道，點頻道名稱旁的討論串圖示。</p></details>
+      <details><summary>這是代練嗎？</summary><p>不是。TMD 裝在你自己的電腦，遊戲帳號你自己登入，不用給我們帳號密碼。</p></details></div>
   </div>
-</main>
-<footer class="foot"><p>&copy; 2026 TMD專業跑殺團. All rights reserved.</p><p>本站為玩家社群網站，非遊戲官方網站，與遊戲公司無關。</p></footer>
+  <div class="box b help"><div><h3>🆘 還是找不到答案？</h3><p>到 Discord「🆘客服中心」按〔我有問題〕，機器人先給解法，不行就開你的專屬討論串。<em>不用私訊管理員。</em></p></div><a class="btn cut pri" href="#" onclick="openModal(); return false;"><i class="fa-brands fa-discord"></i> 前往客服中心</a></div>
+  </section></main>
+<footer class="foot"><div class="w ft">
+  <div><a class="brand" href="index.html"><img src="logo-main.png" alt="" width="42" height="42"><b>TMD專業跑殺團</b></a><p>全自動掛機、跑殺程式。試用、購買、客服都在 Discord。</p></div>
+  <div><h4>使用</h4><a href="index.html#downloads">下載程式</a><a href="index.html#install">安裝教學</a><a href="index.html#faq">常見問題</a></div>
+  <div><h4>服務</h4><a href="index.html#start">新手報到</a><a href="index.html#buy">試用・購買・續約</a><a href="index.html#news">最新消息</a></div>
+  <div><h4>條款</h4><a href="terms.html">授權須知</a><a href="terms.html#terms">使用同意書</a><a href="terms.html#legal">聲明</a></div>
+</div><div class="w legal"><p>&copy; 2026 TMD專業跑殺團. All rights reserved.　TMD 管理員保留所有規則、方案與內容的最終修改與解釋權。</p><p>本站為玩家社群網站，非遊戲官方網站，與遊戲公司無關。</p></div></footer>
 <!-- 加入 Discord 前先看(11/26) -->
 <div class="modal-overlay" id="rulesModal">
   <div class="modal-card">
