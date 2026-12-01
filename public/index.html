@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="home.css?v=8">
 </head>
 <body>
 <nav class="nav"><div class="w">
@@ -19,11 +19,13 @@
   <a class="btn cut pri" href="#" onclick="openModal(); return false;"><i class="fa-brands fa-discord"></i> 加入 Discord</a>
 </div></nav>
 <header class="stage" id="top">
-  <img class="mark" src="logo-main.png" alt="TMD 專業跑殺團" width="330" height="330">
+  <svg class="neon" viewBox="0 0 1400 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g1"><stop stop-color="#2fb4ff" stop-opacity="0"/><stop offset=".5" stop-color="#2fb4ff"/><stop offset="1" stop-color="#ff3d5f" stop-opacity="0"/></linearGradient></defs><g fill="none" stroke="url(#g1)" stroke-width="2"><path d="M-20 520H420l60-60h300l50 50h600"/><path d="M-20 60H280l40 40h420l60-60h640" opacity=".7"/><path d="M700 600l130-230h120l-60 110h140L820 720" opacity=".28"/></g><g fill="#2fb4ff"><circle cx="480" cy="460" r="4"/><circle cx="320" cy="100" r="4"/><circle cx="830" cy="510" r="4" fill="#ff3d5f"/><circle cx="740" cy="100" r="4" fill="#ff3d5f"/></g></svg>
   <div class="w slides">
-    <div class="slide on"><small>TMD 全自動系統</small><h1><i>全自動</i>，<br>從登入到<u>開打</u></h1><p>自動登入、自動進房、自動開打，全程不用手。</p></div>
-    <div class="slide"><small>TMD 跑殺</small><h1><u>自動跑殺</u>，<br>一場接一場</h1><p>自動開房、自動修復、斷線自動重啟。</p></div>
+    <div class="emb"><svg viewBox="0 0 420 420" aria-hidden="true"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2fb4ff"/><stop offset="1" stop-color="#ff3d5f"/></linearGradient></defs><g fill="none" stroke="url(#g2)"><g class="r1"><circle cx="210" cy="210" r="196" stroke-width="2" stroke-dasharray="150 60 30 60"/></g><g class="r2"><circle cx="210" cy="210" r="178" stroke-width="7" stroke-dasharray="3 11" opacity=".55"/></g><path d="M210 22L373 116V304L210 398 47 304V116Z" opacity=".35"/><path d="M18 60V18H60M360 18h42v42M402 360v42h-42M60 402H18v-42" stroke-width="3"/></g></svg><img class="mark" src="logo-main.png" alt="TMD 專業跑殺團" width="270" height="270"><span class="fl f1"><i class="fa-solid fa-robot"></i>全自動掛機</span><span class="fl f2"><i class="fa-solid fa-bolt"></i>跑殺</span><span class="fl f3"><i class="fa-solid fa-circle-check"></i>24 小時無人值守</span></div>
+    <div class="slide on"><div class="tx"><small>TMD 全自動系統</small><h1><i>全自動</i>，<br>從登入到<u>開打</u></h1><p>自動登入、自動進房、自動開打，<br>全程不用手。</p></div><div class="win"><span><b></b><b></b><b></b>TMD 全自動掛機</span><img src="app-afk.png" alt="" width="874" height="503"></div></div>
+    <div class="slide"><div class="tx"><small>TMD 跑殺</small><h1><u>自動跑殺</u>，<br>一場接一場</h1><p>自動開房、自動修復，<br>斷線自動重啟。</p></div><div class="win red"><span><b></b><b></b><b></b>TMD 全自動跑殺</span><img src="app-run.png" alt="" width="874" height="503"></div></div>
     <div class="cta"><a class="btn cut pri" href="#" onclick="openModal(); return false;"><i class="fa-brands fa-discord"></i> 試用・購買</a><a class="btn cut gho" href="#downloads"><i class="fa-solid fa-download"></i> 前往下載</a></div>
+    <ul class="tags"><li><i class="fa-solid fa-right-to-bracket"></i>自動登入</li><li><i class="fa-solid fa-door-open"></i>自動進房</li><li><i class="fa-solid fa-bolt"></i>自動開打</li><li><i class="fa-solid fa-rotate"></i>斷線重開</li><li><i class="fa-solid fa-mobile-screen"></i>手機通知</li><li><i class="fa-solid fa-chart-column"></i>每日報告</li></ul>
   </div>
   <div class="dots"><button aria-label="第 1 張" class="on"></button><button aria-label="第 2 張"></button></div>
 </header>
@@ -44,9 +46,17 @@
     <div><i class="fa-solid fa-shield-halved"></i><strong>自動保護</strong><p>遊戲卡住、沒反應、斷線自動重開，再自動回到房間。</p><span>掛機・跑殺</span></div>
     <div><i class="fa-solid fa-mobile-screen"></i><strong>手機通知</strong><p>需要你處理、已自動處理好，直接傳到手機的 Discord。</p><span>掛機・跑殺</span></div>
     <div><i class="fa-solid fa-chart-column"></i><strong>每天 8 點報告</strong><p>跑了多久、打了幾場、自動處理幾次，每天早上一份。</p><span>掛機・跑殺</span></div>
-  </div></section>  <section id="downloads" class="sec"><h2 class="hd">選擇你的產品</h2><div class="prod">
-    <article class="product c blue" data-product="afk"><div class="ic"><i class="fa-solid fa-robot"></i></div><div class="product-head"><div class="product-name">全自動掛機</div><span class="badge badge-loading" data-role="badge">讀取中</span></div><p class="product-desc">無人值守、自動登入、自動進房、全自動掛機。</p><div data-role="body"></div></article>
-    <article class="product c red" data-product="run"><div class="ic"><i class="fa-solid fa-bolt"></i></div><div class="product-head"><div class="product-name">跑殺</div><span class="badge badge-loading" data-role="badge">讀取中</span></div><p class="product-desc">全自動跑殺程式，自動修復、斷線自動重啟、自動開房。</p><div data-role="body"></div></article>
+  </div></section>  <section id="screens" class="sec"><h2 class="hd">介面簡單，一看就懂</h2><div class="screen">
+    <button class="shot" type="button" data-img="app-run.png"><img src="app-run.png" alt="TMD 程式主畫面" width="874" height="503" loading="lazy"></button>
+    <ul>
+      <li><i class="fa-solid fa-toggle-on"></i><div><strong>三個開關，各管一件事</strong><p>自動登入、自動進房／開房、腳本，要哪個開哪個。</p></div></li>
+      <li><i class="fa-solid fa-circle-check"></i><div><strong>環境檢查，缺什麼直接講</strong><p>準備好會打勾，沒準備好會告訴你是哪一項。</p></div></li>
+      <li><i class="fa-solid fa-play"></i><div><strong>F1 開始、F2 停止</strong><p>不用切回程式視窗，遊戲裡直接按。</p></div></li>
+      <li><i class="fa-solid fa-bell"></i><div><strong>人不在也知道狀況</strong><p>手機通知、每天早上 8 點報告傳到你的 Discord。</p></div></li>
+    </ul>
+  </div></section>  <section id="downloads" class="sec"><h2 class="hd">選擇你的產品</h2><p class="hint">程式畫面為示意，點圖可以放大。</p><div class="prod">
+    <article class="product c blue" data-product="afk"><button class="shot" type="button" data-img="app-afk.png"><img src="app-afk.png" alt="TMD 全自動掛機 程式畫面" width="874" height="503" loading="lazy"></button><div class="product-head"><div class="product-name">全自動掛機</div><span class="badge badge-loading" data-role="badge">讀取中</span></div><p class="product-desc">無人值守、自動登入、自動進房、全自動掛機。</p><div data-role="body"></div></article>
+    <article class="product c red" data-product="run"><button class="shot" type="button" data-img="app-run.png"><img src="app-run.png" alt="TMD 跑殺 程式畫面" width="874" height="503" loading="lazy"></button><div class="product-head"><div class="product-name">跑殺</div><span class="badge badge-loading" data-role="badge">讀取中</span></div><p class="product-desc">全自動跑殺程式，自動修復、斷線自動重啟、自動開房。</p><div data-role="body"></div></article>
   </div></section>
   <section id="start" class="sec"><h2 class="hd">新手報到</h2>
     <div class="steps">
@@ -118,7 +128,12 @@
   <div><h4>服務</h4><a href="index.html#start">新手報到</a><a href="index.html#buy">試用・購買・續約</a><a href="index.html#news">最新消息</a></div>
   <div><h4>條款</h4><a href="terms.html">授權須知</a><a href="terms.html#terms">使用同意書</a><a href="terms.html#legal">聲明</a></div>
 </div><div class="w legal"><p>&copy; 2026 TMD專業跑殺團. All rights reserved.　TMD 管理員保留所有規則、方案與內容的最終修改與解釋權。</p><p>本站為玩家社群網站，非遊戲官方網站，與遊戲公司無關。</p></div></footer>
-<!-- 加入 Discord 前先看(11/26) -->
+<div class="modal-overlay" id="newsModal" role="dialog" aria-modal="true" aria-labelledby="nmTitle"><div class="modal-card">
+  <div class="modal-header"><div><div class="modal-title" id="nmTitle"></div><time id="nmDate"></time></div><button class="modal-close" type="button" aria-label="關閉"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="modal-body"><ul class="rules-list" id="nmBody"></ul></div>
+  <div class="modal-footer"><a class="btn cut pri" id="nmLink" style="justify-content:center"></a></div>
+</div></div>
+<div class="modal-overlay" id="imgModal" role="dialog" aria-label="程式畫面"><img alt="程式畫面放大"></div><!-- 加入 Discord 前先看(11/26) -->
 <div class="modal-overlay" id="rulesModal">
   <div class="modal-card">
     <div class="modal-header">
@@ -157,6 +172,6 @@
     </div>
   </div>
 </div>
-<script src="app.js"></script><script src="home.js"></script>
+<script src="app.js"></script><script src="home.js?v=8"></script>
 </body>
 </html>
