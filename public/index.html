@@ -10,50 +10,39 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
-
-<div class="bg-glow bg-glow-blue"></div>
-<div class="bg-glow bg-glow-red"></div>
-
-<div class="container">
-
-  <!-- 頁首 -->
-  <header class="hero">
-    <img class="hero-logo" src="logo.png" alt="TMD 專業跑殺團" width="160" height="160">
-    <h1 class="hero-title">TMD專業跑殺團</h1>
-    <p class="hero-subtitle">
-      極致全自動化系統！支援無人值守、自動登入、自動進房與全自動掛機，全程零手動，長時間運行依然穩定流暢。
-    </p>
-    <div class="hero-actions">
-      <a class="btn btn-line" href="#" onclick="openModal(); return false;">
-        <i class="fa-brands fa-discord"></i> 加入 Discord(試用・購買・加入跑殺團)
-      </a>
-      <a class="btn btn-ghost" href="#downloads">
-        <i class="fa-solid fa-download"></i> 前往下載
-      </a>
-    </div>
-  </header>
-
-  <!-- 三大特色 -->
-  <section class="features">
-    <div class="feature">
-      <i class="fa-solid fa-bolt feature-icon"></i>
-      <h3>極致全自動系統</h3>
-      <p>支援無人值守、自動登入、自動進房及自動掛機，從啟動到運作全程零手動。</p>
-    </div>
-    <div class="feature">
-      <i class="fa-solid fa-shield-halved feature-icon"></i>
-      <h3>嚴格社群維護</h3>
-      <p>具備完善的房間管理與分流規範，提供公平、有序且高質量的遊戲環境。</p>
-    </div>
-    <div class="feature">
-      <i class="fa-solid fa-arrows-rotate feature-icon"></i>
-      <h3>即時更新與支援</h3>
-      <p>新版本發布後本頁自動更新，程式內建檢查更新，遇到問題隨時尋求協助。</p>
-    </div>
-  </section>
-
+<nav class="nav"><div class="w">
+  <a class="brand" href="#top"><img src="logo.png" alt="" width="42" height="42"><b>TMD專業跑殺團</b></a>
+  <div class="menu"><a href="#news">最新消息</a><a href="#downloads">產品下載</a><a href="#start">怎麼開始</a><a href="#guide">使用說明</a></div>
+  <a class="btn cut pri" href="#" onclick="openModal(); return false;"><i class="fa-brands fa-discord"></i> 加入 Discord</a>
+</div></nav>
+<header class="stage" id="top">
+  <img class="mark" src="logo.png" alt="TMD 專業跑殺團" width="330" height="330">
+  <div class="w slides">
+    <div class="slide on"><small>TMD 全自動系統</small><h1><i>全自動</i>，<br>從登入到<u>開打</u></h1><p>自動登入、自動進房、自動開打，全程不用手。</p></div>
+    <div class="slide"><small>TMD 跑殺</small><h1><u>自動跑殺</u>，<br>一場接一場</h1><p>自動開房、自動修復、斷線自動重啟。</p></div>
+    <div class="cta"><a class="btn cut pri" href="#" onclick="openModal(); return false;"><i class="fa-brands fa-discord"></i> 試用・購買</a><a class="btn cut gho" href="#downloads"><i class="fa-solid fa-download"></i> 前往下載</a></div>
+  </div>
+  <div class="dots"><button aria-label="第 1 張" class="on"></button><button aria-label="第 2 張"></button></div>
+</header>
+<div class="quick"><div class="w">
+  <a href="#downloads"><em>01</em><span><strong>下載程式</strong><small>最新版完整包</small></span></a>
+  <a href="#guide"><em>02</em><span><strong>新手必看</strong><small>安裝步驟、常見問題</small></span></a>
+  <a href="#" onclick="openModal(); return false;"><em>03</em><span><strong>試用購買</strong><small>Discord 自助</small></span></a>
+  <a href="#" onclick="openModal(); return false;"><em>04</em><span><strong>客服中心</strong><small>Discord 按鈕問問題</small></span></a>
+</div></div>
+<main class="w">
+  <section id="news" class="sec"><h2 class="hd">最新消息</h2><div class="news" id="newsList"></div></section>
+  <section id="downloads" class="sec"><h2 class="hd">選擇你的產品</h2><div class="prod">
+    <article class="product c blue" data-product="afk"><div class="ic"><i class="fa-solid fa-robot"></i></div><div class="product-head"><div class="product-name">全自動掛機</div><span class="badge badge-loading" data-role="badge">讀取中</span></div><p class="product-desc">無人值守、自動登入、自動進房、全自動掛機。</p><div data-role="body"></div></article>
+    <article class="product c red" data-product="run"><div class="ic"><i class="fa-solid fa-bolt"></i></div><div class="product-head"><div class="product-name">跑殺</div><span class="badge badge-loading" data-role="badge">讀取中</span></div><p class="product-desc">全自動跑殺程式，自動修復、斷線自動重啟、自動開房。</p><div data-role="body"></div></article>
+  </div></section>
+  <section id="start" class="sec"><h2 class="hd">怎麼開始</h2><div class="steps">
+    <div><b>1</b><strong>加入 Discord</strong><p>先看加入說明，再進來。</p></div><div><b>2</b><strong>完成報到</strong><p>到「新人報到」按按鈕，24 小時內完成。</p></div><div><b>3</b><strong>領試用</strong><p>照機器人的按鈕一步一步做。</p></div><div><b>4</b><strong>開始使用</strong><p>下載、輸入授權碼，完成。</p></div>
+  </div></section>
+  <div class="sec">
   <!-- 授權須知 -->
   <section class="notice">
     <h3><i class="fa-solid fa-lightbulb"></i> 軟體使用與授權須知</h3>
@@ -64,34 +53,6 @@
     </ul>
   </section>
 
-  <!-- 產品下載 -->
-  <section id="downloads" class="products">
-
-    <article class="product" data-product="afk">
-      <div class="product-head">
-        <div class="product-name">
-          <i class="fa-solid fa-robot" style="color: var(--blue);"></i>
-          TMD 全自動掛機
-        </div>
-        <span class="badge badge-loading" data-role="badge"><i class="fa-solid fa-spinner fa-spin"></i> 讀取中</span>
-      </div>
-      <p class="product-desc">無人值守、自動登入、自動進房、全自動掛機。</p>
-      <div data-role="body"></div>
-    </article>
-
-    <article class="product" data-product="run">
-      <div class="product-head">
-        <div class="product-name">
-          <i class="fa-solid fa-bolt" style="color: var(--red);"></i>
-          TMD 跑殺
-        </div>
-        <span class="badge badge-loading" data-role="badge"><i class="fa-solid fa-spinner fa-spin"></i> 讀取中</span>
-      </div>
-      <p class="product-desc">全自動跑殺程式，自動修復、斷線自動重啟、自動開房。</p>
-      <div data-role="body"></div>
-    </article>
-
-  </section>
 
   <!-- 使用說明 -->
   <section id="guide" class="guide">
@@ -120,11 +81,10 @@
     </div>
   </section>
 
-  <footer>
-    <p>&copy; 2026 TMD專業跑殺團. All rights reserved.</p>
-  </footer>
-</div>
-
+  
+  </div>
+</main>
+<footer class="foot"><p>&copy; 2026 TMD專業跑殺團. All rights reserved.</p><p>本站為玩家社群網站，非遊戲官方網站，與遊戲公司無關。</p></footer>
 <!-- 加入 Discord 前先看(11/26) -->
 <div class="modal-overlay" id="rulesModal">
   <div class="modal-card">
@@ -164,6 +124,6 @@
     </div>
   </div>
 </div>
-<script src="app.js"></script>
+<script src="app.js"></script><script src="home.js"></script>
 </body>
 </html>
