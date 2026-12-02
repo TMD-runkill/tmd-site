@@ -17,4 +17,12 @@
     },
     "backup_url": null
   }
+    ,
+  {
+    "key": "knife",
+    "name": "TMD 刀戰",
+    "repo": "TMD-runkill/tmd-knife-releases",
+    "files": { "zip": "TMD-Knife.zip" },
+    "backup_url": null
+  }
 ]
