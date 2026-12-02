@@ -1,4 +1,4 @@
-// 首頁:最新消息(讀 news.json)、大圖輪播。下載和版本由 app.js 負責,這裡不碰。
+// 首頁:最新消息(讀 news.json)、大圖輪播。下載和版本由 app.js 負責 這裡不碰。
 (function () {
   var $ = function (id) { return document.getElementById(id); }, box = $('newsList'), nm = $('newsModal'), im = $('imgModal'), last;
   function hide() { nm.style.display = im.style.display = 'none'; if (last) last.focus(); }
@@ -10,7 +10,7 @@
     nm.style.display = 'flex'; nm.querySelector('.modal-close').focus();
   }
   fetch('news.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (list) {
-    list.slice(0, 6).forEach(function (n) {
+    list.filter(function (n) { return !(window.KNIFE_OVER && /knife/.test(n.link || '')); }).slice(0, 6).forEach(function (n) {
       var b = document.createElement('button'); b.type = 'button'; b.className = 'n ' + (n.color || 'blue');
       b.innerHTML = '<span class="pic"></span><span class="d"><time></time><strong></strong><span class="tx"></span><span class="more">看內容 <i class="fa-solid fa-arrow-right"></i></span></span>';
       var p = b.querySelector('.pic'), x;

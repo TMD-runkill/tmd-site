@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TMD 刀戰｜TMD專業跑殺團</title>
+  <meta name="description" content="TMD 刀戰：自動開房、自動開打 一場接一場。方案、準備事項、即時名額與下載。">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css?v=11">
+</head>
+<body>
+<div class="lto" id="lto" hidden><div class="w"><span class="lt-tag"><i class="fa-solid fa-fire"></i> 限時活動</span><b class="lt-name">TMD 刀戰 開賣中</b><span class="lt-cd" id="ltCd"></span><a class="lt-go" href="knife.html">立即看方案 <i class="fa-solid fa-arrow-right"></i></a></div></div>
+<nav class="nav"><div class="w">
+  <a class="brand" href="index.html"><img src="logo-main.png" alt="" width="42" height="42"><b>TMD專業跑殺團</b></a>
+  <div class="menu"><a href="index.html#news">最新消息</a><a href="index.html#features">功能介紹</a><a href="index.html#downloads">下載</a><a class="hot" data-knife href="knife.html">刀戰</a><a href="index.html#start">新手報到</a><a href="index.html#install">安裝教學</a><a href="index.html#buy">試用購買</a><a href="index.html#faq">常見問題</a></div>
+  <a class="btn cut pri" href="#" onclick="openModal(); return false;"><i class="fa-brands fa-discord"></i> 加入 Discord</a>
+</div></nav>
+<header class="kh"><div class="w"><div><span class="lt-stamp"><i class="fa-solid fa-fire"></i> 限時活動</span><h1><span class="gd">刀戰</span><br>全自動刷場次</h1><p>自動開房、自動開打<br>打完自動回房 一場接一場。</p><div class="kb"><a class="btn cut gdb" href="#plan">看方案</a><a class="btn cut gho" href="#dl">下載</a></div><div class="kcd"><div class="kcd-t" id="kcdT">距離停止購買(12/24 00:00)還有</div><div class="kcd-n"><div><b id="cdD">--</b><span>天</span></div><div><b id="cdH">--</b><span>時</span></div><div><b id="cdM">--</b><span>分</span></div><div><b id="cdS">--</b><span>秒</span></div></div><div class="kcd-f"><i class="fa-solid fa-calendar-days"></i> 一律 3 天・活動 2026/12/28 00:00 結束</div></div></div><div class="win gold"><span><b></b><b></b><b></b>TMD 全自動刀戰(示意畫面)</span><img src="app-knife.png" alt="TMD 刀戰 程式畫面" width="874" height="503"></div></div></header>
+<main class="w">
+<div class="live" id="live" hidden><div><b id="lvUse"></b><span>方案 B 使用中</span></div><div><b id="lvWait"></b><span>排隊中</span></div><div><b id="lvDay"></b><span>輪到約</span></div></div>
+<section id="plan" class="sec"><h2 class="hd">選一個方案</h2><div class="pl">
+<div><h3><i>A</i>自己刷</h3><p class="who">適合：自己有肉的人</p><div class="pr"><div><small>一般</small><b>300</b></div><div class="m"><small>TMD 團員</small><b>200</b></div></div><ul><li>刀戰程式 3 天</li><li>自己準備跑者和肉 共 4 台</li><li>開好就自動跑 斷線自動重啟</li></ul><a class="btn cut pri" href="#" onclick="openModal(); return false;"><i class="fa-brands fa-discord"></i> 購買方案 A</a></div>
+<div class="b"><span class="tg">只要一台電腦</span><span class="tg" data-bwait style="right:auto;left:24px;background:#ef4444;color:#fff">12/7 20:00 開放登記</span><h3><i>B</i>程式 + 3 隻肉</h3><p class="who">適合：沒有肉、只有一台電腦的人</p><div class="pr"><div><small>一般</small><b>600</b></div><div class="m"><small>TMD 團員</small><b>400</b></div></div><ul><li>刀戰程式 4 天</li><li>我們提供 3 隻肉 陪刷 3 天</li><li>刷到 1000 場提早結束</li><li>額滿依登記順序排隊 輪到會通知</li></ul><a class="btn cut gdb" href="#" onclick="openModal(); return false;"><i class="fa-brands fa-discord"></i> 登記方案 B</a></div>
+</div></section>
+<section class="sec"><h2 class="hd">跑者先準備好</h2><div class="rdy"><div><i class="fa-solid fa-person-running"></i><b>1.0</b><span>人物移動速度</span></div><div><svg width="40" height="34" viewBox="0 0 130 118" fill="none" stroke="#ffb52e" stroke-linecap="round"><path d="M18 8Q62 34 98 90" stroke-width="10"/><path d="M84 92L108 76" stroke-width="9"/><path d="M99 93L112 112" stroke-width="13"/></svg><b>武士刀</b><span>武器</span></div><div><i class="fa-solid fa-computer-mouse"></i><b>85</b><span>滑鼠靈敏度</span></div><div><i class="fa-solid fa-display"></i><b>4:3</b><span>畫面比例</span></div></div></section>
+<section class="sec"><h2 class="hd">怎麼開始</h2><div class="steps"><div><b>1</b><strong>下載程式</strong><p>打開後到「授權」複製機器碼。</p></div><div><b>2</b><strong>Discord 登記</strong><p>選 A 或 B 貼上機器碼。</p></div><div><b>3</b><strong>付款、拿 Key</strong><p>B 方案輪到你會通知 24 小時內付款。</p></div><div><b>4</b><strong>啟用、開始</strong><p>輸入 Key 按 F1 一場接一場。</p></div></div></section>
+<section id="dl" class="sec"><h2 class="hd">下載</h2><article class="product c gold kdl" data-product="knife"><div class="product-head"><div class="product-name">TMD 刀戰</div><span class="badge badge-loading" data-role="badge">讀取中</span></div><p class="product-desc">解壓縮後執行主程式 到「授權」複製機器碼、貼上 Key。</p><div data-role="body"></div></article></section>
+<section id="faq" class="sec"><h2 class="hd">常見問題</h2><div class="faq"><div><details><summary>可以代刷嗎？</summary><p>不提供代刷。為了帳號安全 我們不會跟任何人要遊戲帳號密碼 帳號都在你自己的電腦登入。</p></details><details><summary>只有一台電腦可以用嗎？</summary><p>可以 選方案 B 我們提供 3 隻肉。</p></details></div><div><details><summary>肉要準備什麼嗎？</summary><p>不用 只有跑者要準備速度、武士刀、靈敏度和畫面比例。</p></details><details><summary>場次多久會看到？</summary><p>活動場次由遊戲公司每日清晨更新 當天打的隔日才會列入 以活動頁為準。</p></details></div><div><details><summary>可以退費嗎？</summary><p>購買後不退費 3 天內沒刷到 1000 場也不退費 請先確認需求再購買。完整規定看<a href="terms.html#knife" style="color:#ffb52e">刀戰同意書</a>。</p></details><details><summary>跑殺的授權可以用嗎？</summary><p>不行 刀戰是獨立程式、獨立授權。</p></details></div></div></section>
+</main>
+<footer class="foot"><div class="w ft">
+  <div><a class="brand" href="index.html"><img src="logo-main.png" alt="" width="42" height="42"><b>TMD專業跑殺團</b></a><p>全自動掛機、跑殺程式。試用、購買、客服都在 Discord。</p></div>
+  <div><h4>使用</h4><a href="index.html#downloads">下載程式</a><a href="index.html#install">安裝教學</a><a href="index.html#faq">常見問題</a></div>
+  <div><h4>服務</h4><a href="index.html#start">新手報到</a><a href="index.html#buy">試用・購買・續約</a><a href="index.html#news">最新消息</a></div>
+  <div><h4>條款</h4><a href="terms.html">授權須知</a><a href="terms.html#terms">使用同意書</a><a href="terms.html#knife">刀戰規定</a><a href="terms.html#legal">聲明</a></div>
+</div><div class="w legal"><p>&copy; 2026 TMD專業跑殺團. All rights reserved.　TMD 管理員保留所有規則、方案與內容的最終修改與解釋權。</p><p>本站為玩家社群網站 非遊戲官方網站 與遊戲公司無關。</p></div></footer>
+<!-- 加入 Discord 前先看(11/26) -->
+<div class="modal-overlay" id="rulesModal">
+  <div class="modal-card">
+    <div class="modal-header">
+      <div class="modal-title">
+        <i class="fa-solid fa-book-open" style="color: var(--amber);"></i> 加入 Discord 前先看
+      </div>
+      <button class="modal-close" type="button" onclick="closeModal()" aria-label="關閉"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="highlight-box">TMD 提供 <strong>自動跑殺</strong>、<strong>自動掛機</strong>。<br>試用、購買、教學、客服 <strong>全部在 Discord</strong>。</div>
+
+      <div class="rules-title">進 Discord 後照這 4 步</div>
+      <ul class="rules-list">
+        <li>到「📝新人報到」按〔開始報到〕</li>
+        <li>選你要的:🔵 <strong>加入 TMD 跑殺團</strong> 或 🟢 <strong>自己開房/掛機</strong></li>
+        <li>照機器人的按鈕一步一步做(🔵 要加入 TMD 的 LINE 社群 機器人會給你連結)</li>
+        <li>完成後就能領試用、看方案、問客服</li>
+      </ul>
+
+      <div class="rules-title">注意</div>
+      <ul class="rules-list">
+        <li>⏰ 請在 <strong>24 小時內</strong>完成報到 沒完成會被移出 要再從官網重新進來。</li>
+        <li>💬 有問題在 Discord 按〔🆘 我有問題〕,<strong>不用私訊管理員</strong>。</li>
+        <li><strong>嚴禁分享或轉賣 Key</strong>,違規會停用。</li>
+      </ul>
+    </div>
+    <div class="modal-footer">
+      <label class="agree">
+        <input type="checkbox" id="agreeCheck" onchange="toggleJoinBtn()">
+        我看完了
+      </label>
+      <a href="https://discord.gg/nXywNBqCBM"
+         id="joinBtn" class="btn btn-line btn-join" target="_blank" rel="noopener">
+        <i class="fa-brands fa-discord"></i> 前往加入 Discord
+      </a>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+<script src="knife.js"></script>
+<script src="lto.js?v=2"></script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-// 讀取 /api/latest，把每個產品卡的版號、更新說明、下載列填進去。
+// 讀取 /api/latest 把每個產品卡的版號、更新說明、下載列填進去。
 (function () {
   const cards = document.querySelectorAll('.product[data-product]');
 
@@ -18,11 +18,13 @@
     return new Date(iso).toLocaleDateString('zh-TW', { year: 'numeric', month: '2-digit', day: '2-digit' });
   }
 
-  // Release 說明是 Markdown，這裡只處理最常見的「每行一條」清單，其餘原樣顯示。
+  // Release 說明是 Markdown 這裡只處理最常見的「每行一條」清單 其餘原樣顯示。
   function notesToHtml(notes) {
     const lines = String(notes || '')
       .split(/\r?\n/)
       .map((l) => l.replace(/^\s*[-*•]\s*/, '').trim())
+      // 官網不顯示逗點(12/02 使用者):中文旁的逗點換空白、句尾的直接拿掉
+      .map((l) => l.replace(/[\uFF0C,]\s*$/, '').replace(/\uFF0C|(?<=[^\x00-\x7F]),(?=[^\x00-\x7F])/g, ' '))
       .filter(Boolean);
     if (!lines.length) return '<li>無更新說明</li>';
     return lines.map((l) => '<li>' + esc(l) + '</li>').join('');
@@ -64,7 +66,7 @@
       badge.className = 'badge badge-error';
       badge.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> 暫時無法取得';
       body.innerHTML =
-        '<p class="product-msg">暫時無法取得版本資訊，請稍後再試。</p>' +
+        '<p class="product-msg">暫時無法取得版本資訊 請稍後再試。</p>' +
         '<div class="dl-list">' + backupRow(data && data.backup_url) + '</div>';
       return;
     }
@@ -72,7 +74,7 @@
     if (data.status === 'building') {
       badge.className = 'badge badge-building';
       badge.innerHTML = '<i class="fa-solid fa-wrench"></i> 建置中';
-      body.innerHTML = '<p class="product-msg">此工具目前正在研發測試中，完成後將於此處開放下載，敬請期待！</p>';
+      body.innerHTML = '<p class="product-msg">此工具目前正在研發測試中 完成後將於此處開放下載 敬請期待！</p>';
       return;
     }
 
@@ -87,7 +89,7 @@
         '<ul>' + notesToHtml(data.notes) + '</ul>' +
       '</div>' +
       '<div class="dl-list">' +
-        (files.length ? files.map(fileRow).join('') : '<p class="product-msg">最新版尚未附上檔案，請稍後再試。</p>') +
+        (files.length ? files.map(fileRow).join('') : '<p class="product-msg">最新版尚未附上檔案 請稍後再試。</p>') +
         backupRow(data.backup_url) +
       '</div>';
   }
