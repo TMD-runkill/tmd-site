@@ -1,5 +1,5 @@
 [
-  { "color": "gold", "img": "app-knife.png", "icon": "fa-bolt", "title": "🔥 限時活動:TMD 刀戰", "date": "一律 3 天・12/24 停止購買", "text": "自動開打、一場接一場 兩種方案。", "body": ["方案 A：有肉 買程式自己刷", "方案 B：準備一台電腦 程式 + 3 隻肉", "不提供代刷 帳號在你自己的電腦登入"], "link": "knife.html", "linkText": "看方案與登記" },
+  { "color": "gold", "img": "app-knife.png", "icon": "fa-bolt", "title": "🔥 限時活動:TMD 刀戰", "date": "一天 100 起・12/27 停止購買", "text": "自動開打、一場接一場 兩種方案。", "body": ["方案 A：有肉 買程式自己刷 一天 100", "方案 B：準備一台電腦 程式 + 3 隻肉 一天 200", "不提供代刷 帳號在你自己的電腦登入"], "link": "knife.html", "linkText": "看方案與登記" },
   { "color": "blue", "img": "app-afk.png", "icon": "fa-rocket", "title": "1.1.0 版本上線", "date": "2026/11/15", "text": "全新介面、手機通知、每天早上自動報告。",
     "body": ["全新介面：主畫面、腳本設定、保護・通知、授權、說明 五頁分清楚", "新增手機通知：斷線、當機、需要你處理的狀況 直接傳到手機 Discord", "每天早上 8 點自動傳一份報告到 Discord", "遊戲跑更新時會等更新完成 不會中途被重開", "進房更準確 多項穩定性改善"], "link": "#downloads", "linkText": "前往下載" },
   { "color": "gold", "icon": "fa-brands fa-discord", "title": "試用、購買、客服都在 Discord", "date": "現在開放", "text": "報到後照機器人的按鈕一步一步做。",

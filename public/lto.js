@@ -2,7 +2,7 @@
 // 12/28 00:00 活動結束後:官網上所有刀戰的東西自動消失(橫幅、選單、首頁輪播、下載卡片、最新消息、同意書段落),刀戰頁導回首頁。
 // 這個檔要放在 home.js 前面載入(輪播和最新消息要先拿掉刀戰再開始)。
 (function () {
-  var stop = new Date('2026-12-24T00:00:00+08:00'), end = new Date('2026-12-28T00:00:00+08:00');
+  var stop = new Date('2026-12-27T00:00:00+08:00'), end = new Date('2026-12-28T00:00:00+08:00');
   var now0 = new Date();
   // 方案 B 12/7 20:00 才開放登記(12/2 使用者:A 先開賣),時間到「開放登記」的標籤自動拿掉
   if (now0 >= new Date('2026-12-07T20:00:00+08:00')) [].forEach.call(document.querySelectorAll('[data-bwait]'), function (e) { e.remove(); });

@@ -24,8 +24,11 @@
   addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
   [].forEach.call(document.querySelectorAll('.shot'), function (b) { b.onclick = function () { last = b; im.querySelector('img').src = b.getAttribute('data-img'); im.style.display = 'flex'; }; });
   var s = document.querySelectorAll('.slide'), d = document.querySelectorAll('.dots button'), i = 0, t;
-  function go(k) { s[i].classList.remove('on'); d[i].classList.remove('on'); i = k % s.length; s[i].classList.add('on'); d[i].classList.add('on'); }
-  function play() { clearInterval(t); t = setInterval(function () { go(i + 1); }, 5000); }
+  // 刀戰那張:大圖下面換成「看刀戰方案」、停久一點(12/3 使用者:一進官網就看到刀戰)
+  function mark() { var st = document.getElementById('top'); if (st && s[i]) st.classList.toggle('k1', s[i].hasAttribute('data-knife-slide')); }
+  function go(k) { s[i].classList.remove('on'); d[i].classList.remove('on'); i = k % s.length; s[i].classList.add('on'); d[i].classList.add('on'); mark(); }
+  function play() { clearTimeout(t); t = setTimeout(function () { go(i + 1); play(); }, s[i] && s[i].hasAttribute('data-knife-slide') ? 10000 : 5000); }
+  mark();
   d.forEach(function (b, k) { b.addEventListener('click', function () { go(k); play(); }); });
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) play();
 })();
