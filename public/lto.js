@@ -4,8 +4,8 @@
 (function () {
   var stop = new Date('2026-12-27T00:00:00+08:00'), end = new Date('2026-12-28T00:00:00+08:00');
   var now0 = new Date();
-  // 方案 B 12/7 20:00 才開放登記(12/2 使用者:A 先開賣),時間到「開放登記」的標籤自動拿掉
-  if (now0 >= new Date('2026-12-07T20:00:00+08:00')) [].forEach.call(document.querySelectorAll('[data-bwait]'), function (e) { e.remove(); });
+  // 方案 B 開放登記時間(12/2 定 12/7 20:00;12/5 使用者提早到 12/5 15:30),時間到「開放登記」的標籤自動拿掉
+  if (now0 >= new Date('2026-12-05T15:30:00+08:00')) [].forEach.call(document.querySelectorAll('[data-bwait]'), function (e) { e.remove(); });
   window.KNIFE_OVER = now0 >= end;
   if (window.KNIFE_OVER) {
     if (/knife\.html/.test(location.pathname)) { location.replace('index.html'); return; }
