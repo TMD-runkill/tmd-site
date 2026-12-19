@@ -4,3 +4,11 @@
 
 [functions]
   node_bundler = "esbuild"
+
+# 待98(2026-12-19):封鎖名單改放 tmd-blocklist repo,這裡轉接過去,封鎖/解封不再觸發官網部署。
+# force = true:就算 public/blocklist.txt 還在,也以轉接為準(要退回只要刪掉這一段)。
+[[redirects]]
+  from = "/blocklist.txt"
+  to = "https://raw.githubusercontent.com/TMD-runkill/tmd-blocklist/main/blocklist.txt"
+  status = 200
+  force = true
